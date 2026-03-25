@@ -1,2 +1,7 @@
 hi
+<<<<<<< HEAD
 fav color is purple
+=======
+helo
+hi kiran
+>>>>>>> dev
